@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Biosensor Casero</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Biosensor de Anemia</h1>
+        <p>Coloca la tira reactiva frente a la cámara y toma una foto.</p>
+        <video id="video" width="320" height="240" autoplay></video>
+        <button id="startbutton">Tomar Foto</button>
+        <canvas id="canvas" width="320" height="240" style="display:none;"></canvas>
+        <div id="result-box">
+            <p>Color de la muestra: <span id="color-result"></span></p>
+            <p id="interpretation"></p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
